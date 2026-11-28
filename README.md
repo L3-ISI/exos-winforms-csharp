@@ -1,0 +1,30 @@
+# Exercices Windows Forms (C#)
+
+Exercices 1 à 3 du support « Base C# Windows Forms » (M. Thioye), L3 Génie Logiciel, ISI.
+
+**Outils :** Visual Studio 2026 avec la charge « Développement .NET Desktop », .NET 10.
+
+## Contenu
+
+| Formulaire | Exercice | Fichiers |
+|---|---|---|
+| `frmMenu` | Menu d'accueil (un bouton par exo) | `frmMenu.cs` |
+| `frmVilles` | Exo 1 : ListBox de villes (Ajouter / Supprimer) | `frmVilles.cs` |
+| `frmCombo` | Exo 2 : ComboBox (Ajouter, Supprimer, Tout supprimer, Quitter) | `frmCombo.cs` |
+| `frmFiche` | Exo 3 : cases à cocher et résumé des champs cochés | `frmFiche.cs` |
+
+## Comment participer
+
+1. **Cloner** : Visual Studio > *Cloner un dépôt* > coller l'URL du dépôt.
+2. **Créer sa branche** (en bas à droite, menu Git > *Nouvelle branche*), à partir de `main` :
+   `exo1-<ton-pseudo>`, `exo2-<ton-pseudo>`…
+3. Ouvrir **seulement le formulaire de ton exo** (double-clic dans l'Explorateur de solutions),
+   placer les contrôles avec les noms (`Name`) de l'énoncé, puis écrire le code.
+4. Tester avec **F5** (le menu s'ouvre, cliquer sur le bouton de ton exo).
+5. **Commit + Push** (fenêtre *Modifications Git*), puis ouvrir une **Pull Request** vers `main` sur GitHub.
+
+⚠️ Ne modifiez pas les fichiers des autres exercices ni `frmMenu` : cela évite les conflits.
+
+## Règles de nommage (préfixes)
+
+`frm` Form · `lbl` Label · `txt` TextBox · `btn` Button · `lst` ListBox · `cmb` ComboBox · `chk` CheckBox · `rdb` RadioButton · `mnu` Menu

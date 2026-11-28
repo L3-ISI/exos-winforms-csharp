@@ -7,4 +7,14 @@ public partial class frmFiche : Form
     {
         InitializeComponent();
     }
+
+    private void frmFiche_Load(object sender, EventArgs e)
+    {
+
+    }
+
+    private void checkBox1_CheckedChanged(object sender, EventArgs e)
+    {
+
+    }
 }

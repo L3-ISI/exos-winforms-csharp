@@ -39,7 +39,7 @@ partial class frmFiche
         chkNom.TabIndex = 0;
         chkNom.Text = "Nom";
         chkNom.UseVisualStyleBackColor = true;
-        chkNom.CheckedChanged += checkBox1_CheckedChanged;
+        chkNom.CheckedChanged += Actualiser;
         // 
         // txtNom
         // 
@@ -47,6 +47,7 @@ partial class frmFiche
         txtNom.Name = "txtNom";
         txtNom.Size = new Size(140, 23);
         txtNom.TabIndex = 1;
+        txtNom.TextChanged += this.Actualiser;
         // 
         // chkPrenom
         // 
@@ -57,7 +58,7 @@ partial class frmFiche
         chkPrenom.TabIndex = 0;
         chkPrenom.Text = "Prenom";
         chkPrenom.UseVisualStyleBackColor = true;
-        chkPrenom.CheckedChanged += checkBox1_CheckedChanged;
+        chkPrenom.CheckedChanged += Actualiser;
         // 
         // txtPrenom
         // 
@@ -65,6 +66,7 @@ partial class frmFiche
         txtPrenom.Name = "txtPrenom";
         txtPrenom.Size = new Size(140, 23);
         txtPrenom.TabIndex = 1;
+        txtPrenom.TextChanged += this.Actualiser;
         // 
         // chkDateNaiss
         // 
@@ -75,7 +77,7 @@ partial class frmFiche
         chkDateNaiss.TabIndex = 0;
         chkDateNaiss.Text = "Date de Naissance";
         chkDateNaiss.UseVisualStyleBackColor = true;
-        chkDateNaiss.CheckedChanged += checkBox1_CheckedChanged;
+        chkDateNaiss.CheckedChanged += Actualiser;
         // 
         // txtDateNaiss
         // 
@@ -83,6 +85,7 @@ partial class frmFiche
         txtDateNaiss.Name = "txtDateNaiss";
         txtDateNaiss.Size = new Size(140, 23);
         txtDateNaiss.TabIndex = 1;
+        txtDateNaiss.TextChanged += this.Actualiser;
         // 
         // chkLieuNaiss
         // 
@@ -93,7 +96,7 @@ partial class frmFiche
         chkLieuNaiss.TabIndex = 0;
         chkLieuNaiss.Text = "Lieu de Naissance";
         chkLieuNaiss.UseVisualStyleBackColor = true;
-        chkLieuNaiss.CheckedChanged += checkBox1_CheckedChanged;
+        chkLieuNaiss.CheckedChanged += Actualiser;
         // 
         // chkTel
         // 
@@ -104,7 +107,7 @@ partial class frmFiche
         chkTel.TabIndex = 0;
         chkTel.Text = "Tél";
         chkTel.UseVisualStyleBackColor = true;
-        chkTel.CheckedChanged += checkBox1_CheckedChanged;
+        chkTel.CheckedChanged += Actualiser;
         // 
         // txtLieuNaiss
         // 
@@ -112,6 +115,7 @@ partial class frmFiche
         txtLieuNaiss.Name = "txtLieuNaiss";
         txtLieuNaiss.Size = new Size(140, 23);
         txtLieuNaiss.TabIndex = 1;
+        txtLieuNaiss.TextChanged += this.Actualiser;
         // 
         // txtTel
         // 
@@ -119,6 +123,7 @@ partial class frmFiche
         txtTel.Name = "txtTel";
         txtTel.Size = new Size(140, 23);
         txtTel.TabIndex = 1;
+        txtTel.TextChanged += Actualiser;
         // 
         // txtResultat
         // 

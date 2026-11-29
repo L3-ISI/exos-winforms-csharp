@@ -20,8 +20,8 @@ partial class frmVilles
         lstVilles = new ListBox();
         txtVille = new TextBox();
         lblNouvelle = new Label();
-        Ajouter = new Button();
-        Supprimer = new Button();
+        btnAjouter = new Button();
+        btnSupprimer = new Button();
         SuspendLayout();
         // 
         // lstVilles
@@ -49,37 +49,37 @@ partial class frmVilles
         lblNouvelle.Name = "lblNouvelle";
         lblNouvelle.Size = new Size(200, 25);
         lblNouvelle.TabIndex = 2;
-        lblNouvelle.Text = "Entrez une nouvelle ville";
+        lblNouvelle.Text = "Entrez une nouvelle ville :";
         // 
         // Ajouter
         // 
-        Ajouter.BackColor = SystemColors.ControlLight;
-        Ajouter.Location = new Point(426, 209);
-        Ajouter.Name = "Ajouter";
-        Ajouter.Size = new Size(143, 34);
-        Ajouter.TabIndex = 3;
-        Ajouter.Text = "&Ajouter";
-        Ajouter.UseVisualStyleBackColor = false;
-        Ajouter.Click += btnAjouter_Click;
+        btnAjouter.BackColor = SystemColors.ControlLight;
+        btnAjouter.Location = new Point(426, 209);
+        btnAjouter.Name = "btnAjouter";
+        btnAjouter.Size = new Size(143, 34);
+        btnAjouter.TabIndex = 3;
+        btnAjouter.Text = "&Ajouter";
+        btnAjouter.UseVisualStyleBackColor = false;
+        btnAjouter.Click += btnAjouter_Click;
         // 
-        // Supprimer
+        // btnSupprimer
         // 
-        Supprimer.BackColor = SystemColors.ControlLight;
-        Supprimer.Location = new Point(426, 271);
-        Supprimer.Name = "Supprimer";
-        Supprimer.Size = new Size(143, 34);
-        Supprimer.TabIndex = 4;
-        Supprimer.Text = "&Supprimer";
-        Supprimer.UseVisualStyleBackColor = false;
-        Supprimer.Click += btnSupprimer_Click;
+        btnSupprimer.BackColor = SystemColors.ControlLight;
+        btnSupprimer.Location = new Point(426, 271);
+        btnSupprimer.Name = "btnSupprimer";
+        btnSupprimer.Size = new Size(143, 34);
+        btnSupprimer.TabIndex = 4;
+        btnSupprimer.Text = "&Supprimer";
+        btnSupprimer.UseVisualStyleBackColor = false;
+        btnSupprimer.Click += btnSupprimer_Click;
         // 
         // frmVilles
         // 
         AutoScaleDimensions = new SizeF(10F, 25F);
         AutoScaleMode = AutoScaleMode.Font;
         ClientSize = new Size(714, 667);
-        Controls.Add(Supprimer);
-        Controls.Add(Ajouter);
+        Controls.Add(btnSupprimer);
+        Controls.Add(btnAjouter);
         Controls.Add(lblNouvelle);
         Controls.Add(txtVille);
         Controls.Add(lstVilles);
@@ -96,6 +96,7 @@ partial class frmVilles
     private ListBox lstVilles;
     private TextBox txtVille;
     private Label lblNouvelle;
-    private Button Ajouter;
-    private Button Supprimer;
+    private Button btnAjouter;
+    private Button btnSupprimer;
+
 }

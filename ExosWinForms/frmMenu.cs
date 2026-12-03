@@ -13,6 +13,11 @@ public partial class frmMenu : Form
     {
         new frmVilles().ShowDialog();
     }
+         
+    private void btnExo1Perso_Click(object sender, EventArgs e)
+    {
+        new frmVillesPerso().ShowDialog();
+    }
 
     private void btnExo2_Click(object sender, EventArgs e)
     {

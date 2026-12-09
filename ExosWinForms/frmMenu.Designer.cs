@@ -24,6 +24,7 @@ partial class frmMenu
         btnQuitter = new Button();
         btnExo4 = new Button();
         btnExo5 = new Button();
+        btnExo6 = new Button();
         SuspendLayout();
         // 
         // lblTitre
@@ -38,7 +39,7 @@ partial class frmMenu
         // 
         // btnExo1
         // 
-        btnExo1.Location = new Point(60, 70);
+        btnExo1.Location = new Point(60, 53);
         btnExo1.Name = "btnExo1";
         btnExo1.Size = new Size(260, 35);
         btnExo1.TabIndex = 1;
@@ -48,7 +49,7 @@ partial class frmMenu
         // 
         // btnExo2
         // 
-        btnExo2.Location = new Point(60, 115);
+        btnExo2.Location = new Point(60, 96);
         btnExo2.Name = "btnExo2";
         btnExo2.Size = new Size(260, 35);
         btnExo2.TabIndex = 2;
@@ -58,7 +59,7 @@ partial class frmMenu
         // 
         // btnExo3
         // 
-        btnExo3.Location = new Point(60, 160);
+        btnExo3.Location = new Point(60, 141);
         btnExo3.Name = "btnExo3";
         btnExo3.Size = new Size(260, 35);
         btnExo3.TabIndex = 3;
@@ -68,7 +69,7 @@ partial class frmMenu
         // 
         // btnQuitter
         // 
-        btnQuitter.Location = new Point(60, 305);
+        btnQuitter.Location = new Point(60, 320);
         btnQuitter.Name = "btnQuitter";
         btnQuitter.Size = new Size(260, 35);
         btnQuitter.TabIndex = 4;
@@ -78,7 +79,7 @@ partial class frmMenu
         // 
         // btnExo4
         // 
-        btnExo4.Location = new Point(60, 205);
+        btnExo4.Location = new Point(60, 185);
         btnExo4.Name = "btnExo4";
         btnExo4.Size = new Size(260, 35);
         btnExo4.TabIndex = 5;
@@ -88,7 +89,7 @@ partial class frmMenu
         // 
         // btnExo5
         // 
-        btnExo5.Location = new Point(60, 250);
+        btnExo5.Location = new Point(60, 231);
         btnExo5.Name = "btnExo5";
         btnExo5.Size = new Size(260, 35);
         btnExo5.TabIndex = 6;
@@ -96,11 +97,22 @@ partial class frmMenu
         btnExo5.UseVisualStyleBackColor = true;
         btnExo5.Click += btnExo5_Click;
         // 
+        // btnExo6
+        // 
+        btnExo6.Location = new Point(60, 272);
+        btnExo6.Name = "btnExo6";
+        btnExo6.Size = new Size(260, 35);
+        btnExo6.TabIndex = 7;
+        btnExo6.Text = "Exo &6 : Couleurs";
+        btnExo6.UseVisualStyleBackColor = true;
+        btnExo6.Click += btnExo6_Click;
+        // 
         // frmMenu
         // 
         AutoScaleDimensions = new SizeF(7F, 15F);
         AutoScaleMode = AutoScaleMode.Font;
         ClientSize = new Size(380, 370);
+        Controls.Add(btnExo6);
         Controls.Add(btnExo4);
         Controls.Add(btnExo5);
         Controls.Add(lblTitre);
@@ -126,4 +138,5 @@ partial class frmMenu
     private Button btnQuitter;
     private Button btnExo4;
     private Button btnExo5;
+    private Button btnExo6;
 }

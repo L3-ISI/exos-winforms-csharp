@@ -38,4 +38,9 @@ public partial class frmMenu : Form
     {
         new Exo5_frmInterets().ShowDialog();
     }
+
+    private void btnExo6_Click(object sender, EventArgs e)
+    {
+        new frmCouleurs().ShowDialog();
+    }
 }

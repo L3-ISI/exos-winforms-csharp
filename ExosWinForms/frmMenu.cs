@@ -33,4 +33,9 @@ public partial class frmMenu : Form
     {
         new frmBienvenue().ShowDialog();
     }
+
+    private void btnExo5_Click(object sender, EventArgs e)
+    {
+        new Exo5_frmInterets().ShowDialog();
+    }
 }

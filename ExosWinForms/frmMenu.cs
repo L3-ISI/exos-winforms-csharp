@@ -28,4 +28,9 @@ public partial class frmMenu : Form
     {
         Application.Exit();
     }
+
+    private void btnExo5_Click(object sender, EventArgs e)
+    {
+        new Exo5_frmInterets().ShowDialog();
+    }
 }

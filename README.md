@@ -1,6 +1,6 @@
 # Exercices Windows Forms (C#)
 
-Exercices 1 à 3 du support « Base C# Windows Forms » (M. Thioye), L3 Génie Logiciel, ISI.
+Exercices 1 à 6 du support « Base C# Windows Forms » (M. Thioye), L3 Génie Logiciel, ISI.
 
 **Outils :** Visual Studio 2026 avec la charge « Développement .NET Desktop », .NET 10.
 
@@ -12,6 +12,10 @@ Exercices 1 à 3 du support « Base C# Windows Forms » (M. Thioye), L3 Génie L
 | `frmVilles` | Exo 1 : ListBox de villes (Ajouter / Supprimer) | `frmVilles.cs` |
 | `frmCombo` | Exo 2 : ComboBox (Ajouter, Supprimer, Tout supprimer, Quitter) | `frmCombo.cs` |
 | `frmFiche` | Exo 3 : cases à cocher et résumé des champs cochés | `frmFiche.cs` |
+| `frmBienvenue` | Exo 4 : saisie du nom et message de bienvenue | `frmBienvenue.cs` |
+| `Exo5_frmInterets` | Exo 5 : calcul d'intérêts (Calculer, Initialisation, Aide, Fin) | `Exo5_frmInterets.cs` |
+| `frmAide` | Exo 5 : fenêtre d'aide ouverte par le bouton Aide | `frmAide.cs` |
+| `frmCouleurs` | Exo 6 : RadioButton qui changent la couleur de fond | `frmCouleurs.cs` |
 
 ## Comment participer
 
@@ -23,7 +27,9 @@ Exercices 1 à 3 du support « Base C# Windows Forms » (M. Thioye), L3 Génie L
 4. Tester avec **F5** (le menu s'ouvre, cliquer sur le bouton de ton exo).
 5. **Commit + Push** (fenêtre *Modifications Git*), puis ouvrir une **Pull Request** vers `main` sur GitHub.
 
-⚠️ Ne modifiez pas les fichiers des autres exercices ni `frmMenu` : cela évite les conflits.
+⚠️ Ne modifiez pas les fichiers des autres exercices. Chaque exo ajoute son bouton dans `frmMenu` :
+pour éviter les conflits, faites **Extraire** sur `main` avant de créer votre branche, et faites
+fusionner votre PR avant de commencer l'exo suivant.
 
 ## Règles de nommage (préfixes)
 
